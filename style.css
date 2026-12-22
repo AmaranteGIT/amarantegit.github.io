@@ -411,22 +411,16 @@ main>#about{--muted:#3e302a;background:var(--about-stone);padding-block:var(--se
 .hero-actions .contact-button{display:inline-block}
 @media(max-width:650px){.hero-stats{gap:10px 22px}.hero-stats li{flex:1 1 40%}}
 
-/* Unreal Engine case (preview) */
-.engine-case{display:grid;grid-template-columns:minmax(0,.7fr) minmax(0,1.35fr);gap:0;border:1px solid var(--rule);background:#ecebe4;margin:0 0 55px}
-.engine-head{padding:clamp(24px,4vw,48px);border-right:1px solid var(--rule)}
-.engine-head .role{color:var(--accent)}
-.engine-head h3{font-family:var(--display-font);font-size:clamp(32px,3.8vw,50px);font-weight:400;letter-spacing:-.035em;line-height:1.08;margin:0 0 14px}
-.engine-period{margin:0;color:var(--muted);font-size:15px}
-.engine-body{padding:clamp(24px,4vw,48px)}
-.engine-body .case-facts{margin-top:0;max-width:none}
-.term-decisions{margin:26px 0 0}
-.term-decisions figcaption{font-size:14px;font-weight:700;letter-spacing:.02em;text-transform:uppercase;color:var(--muted);margin-bottom:8px}
-.term-decisions dl{margin:0}
-.term-decisions dl div{display:grid;grid-template-columns:minmax(130px,.42fr) 1fr;gap:16px;border-top:1px solid var(--rule);padding:11px 0}
-.term-decisions dt{font-family:var(--display-font);font-size:18px;font-weight:400}
-.term-decisions dd{color:var(--ink);font-size:16px}
-.term-decisions dd span{font-family:var(--display-font);font-size:18px;color:var(--accent)}
-.term-decisions small{display:block;color:var(--muted);font-size:14px;line-height:1.45;margin-top:3px}
-@media(max-width:650px){.engine-case{grid-template-columns:1fr;margin:0 0 32px}.engine-head{border-right:0;border-bottom:1px solid var(--rule);padding:24px 20px}.engine-body{padding:22px 20px}.term-decisions dl div{grid-template-columns:1fr;gap:2px}}
-.engine-lead{margin:18px 0 0;font-size:var(--body-size);line-height:1.55;color:var(--ink)}
 .learn-loop figcaption{font-family:var(--text-font);font-size:var(--body-size);line-height:1.55;letter-spacing:0;max-width:760px}
+/* Unreal case uses the Netflix feature layout; only small adjustments */
+.engine-case .role{display:block;color:var(--accent);font-weight:700;font-size:var(--meta-size);margin-bottom:10px}
+.engine-case .engine-lead{margin:0 0 14px;color:var(--ink)}
+.engine-case .case-facts{max-width:640px;margin-bottom:0}
+/* Spacing: the gap between sections is clearly larger than any gap inside one */
+:root{--section-space:72px}
+#games{padding-bottom:var(--section-space)}
+#research{padding-bottom:0}
+#contact{padding-top:var(--section-space)}
+#transcreation .zexal-intro{margin-top:34px;padding-top:28px}
+.class-artwork{margin-top:28px}
+@media(max-width:650px){:root{--section-space:48px}#games{padding-bottom:var(--section-space)}#transcreation .zexal-intro{margin-top:26px}}
