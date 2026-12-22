@@ -429,3 +429,4 @@ main>#about{--muted:#3e302a;background:var(--about-stone);padding-block:var(--se
 .term-decisions small{display:block;color:var(--muted);font-size:14px;line-height:1.45;margin-top:3px}
 @media(max-width:650px){.engine-case{grid-template-columns:1fr;margin:0 0 32px}.engine-head{border-right:0;border-bottom:1px solid var(--rule);padding:24px 20px}.engine-body{padding:22px 20px}.term-decisions dl div{grid-template-columns:1fr;gap:2px}}
 .engine-lead{margin:18px 0 0;font-size:var(--body-size);line-height:1.55;color:var(--ink)}
+.learn-loop figcaption{font-family:var(--text-font);font-size:var(--body-size);line-height:1.55;letter-spacing:0;max-width:760px}
