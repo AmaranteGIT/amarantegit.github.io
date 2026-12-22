@@ -365,3 +365,6 @@ main>#about{--muted:#3e302a;background:var(--about-stone);padding-block:var(--se
 .card-illustrations img{display:block;width:104px;height:104px;object-fit:contain;border-radius:3px}
 .card-illustrations a:hover{outline:1px solid var(--creative-paper)}
 .card-illustrations a:focus-visible{outline:2px solid var(--creative-paper)}
+
+/* Celular: cabeçalho mais baixo. A navegação fica numa linha só, com rolagem lateral, em vez de quebrar em várias linhas. */
+@media(max-width:650px){html{scroll-padding-top:92px}.top-inner{padding-block:8px}.home{margin-bottom:4px}.top-inner nav{flex-wrap:nowrap;white-space:nowrap;overflow-x:auto;gap:15px;padding-bottom:6px;scrollbar-width:none;-webkit-overflow-scrolling:touch}.top-inner nav::-webkit-scrollbar{display:none}.top-inner nav a{flex:none}}
