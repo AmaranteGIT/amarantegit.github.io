@@ -389,3 +389,21 @@ main>#about{--muted:#3e302a;background:var(--about-stone);padding-block:var(--se
 .research-case .case-facts{max-width:none}
 .research-policy{margin:18px 0 0;font-weight:700}
 #research{padding-bottom:var(--section-space)}
+/* Learning loop diagram (AI section) */
+.research-goal{margin:14px 0 0!important}
+.learn-loop{margin:6px 0 30px;max-width:880px}
+.learn-loop ol{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;align-items:center;gap:10px 0}
+.learn-loop li{display:flex;align-items:center;font-size:var(--meta-size);font-weight:700;line-height:1.3;color:var(--ink)}
+.learn-loop li::before{content:"";display:none}
+.learn-loop li:not(:last-child)::after{content:"→";margin:0 12px;color:var(--accent);font-weight:400}
+.learn-loop li{border:1px solid var(--rule);border-radius:999px;padding:7px 14px;background:transparent}
+.learn-loop li:not(:last-child){margin-right:34px;position:relative}
+.learn-loop li:not(:last-child)::after{position:absolute;right:-27px}
+.learn-loop li.loop-back{border-color:var(--accent);color:var(--accent)}
+.learn-loop li.loop-back::after{content:"↺";margin-left:8px;font-weight:400}
+.learn-loop figcaption{margin-top:14px;font-family:var(--display-font);font-size:clamp(1.25rem,2vw,1.5rem);line-height:1.3;letter-spacing:-.02em;color:var(--ink)}
+@media(max-width:650px){
+ .learn-loop ol{flex-direction:column;align-items:flex-start;gap:0}
+ .learn-loop li:not(:last-child){margin:0 0 26px 0}
+ .learn-loop li:not(:last-child)::after{content:"↓";right:auto;left:18px;top:calc(100% + 3px);margin:0}
+}
