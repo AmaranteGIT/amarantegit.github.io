@@ -486,3 +486,51 @@ main>#tabletop,main>#about{--rule:var(--band-rule)}
 #games,#audiovisual,#qa,#research{padding-block:var(--section-space)}
 main>#transcreation,main>#tabletop,main>#about{padding-block:var(--section-space)}
 #contact{padding-top:var(--section-space)}
+/* R7: one type scale for the whole page.
+   section title / display title / card title / body / meta */
+:root{
+ --fs-section:clamp(1.5rem,1.2rem + 1vw,2.125rem);
+ --fs-display:clamp(1.75rem,1.3rem + 1.4vw,2.5rem);
+ --fs-card:1.1875rem;
+ --fs-body:1.0625rem;
+ --fs-meta:.875rem;
+ --section-title:var(--fs-section);--display-title:var(--fs-display);--card-title:var(--fs-card);--body-size:var(--fs-body);--meta-size:var(--fs-meta);
+}
+body{font-size:var(--fs-body);overflow-x:clip}
+.section-line h2{font-size:var(--fs-section)}
+.section-line p,.trans-section .section-line p{font-size:var(--fs-meta);white-space:normal}
+.feature-copy h3,.qa-highlight h3,.netflix-title h3,.av-intro h3,.trans-intro h3,.research-intro h3,.recent-intro h3{
+ font-family:var(--display-font);font-size:var(--fs-display);font-weight:400;letter-spacing:-.035em;line-height:1.14}
+.qa-cases h3,.av-work h3,.tabletop-grid h3,.about-grid h3,.archive h3,.gallery-header h3,.research-case h3,.artwork-heading h3,.netflix-detail h4,.av-work article h4{
+ font-family:var(--text-font);font-size:var(--fs-card);font-weight:700;letter-spacing:-.02em;line-height:1.3}
+.av-work>h3{margin-bottom:4px}
+.feature-copy p,.case-facts li,.qa-highlight p,.qa-cases p,.netflix-detail p,.av-intro>p,.av-work article p,.example p,.tabletop-intro p,.tabletop-grid p,.about-grid p,.experience dd,.research-intro p,.recent-intro p,.trans-intro p,.opening-text .profile-bio,.contact p,.av-methods dd,.av-methods dt,.credit-list li,.learn-loop figcaption,.engine-case .engine-lead{
+ font-size:var(--fs-body);line-height:1.6}
+.role,.feature-copy .role,.engine-case .role,.netflix-period,.qa-dates,.qa-company,.small-note,.zexal-art figcaption,.footer,.experience dt,.project p,.example h4,.research-tools,.opening-text .profile-domains,.opening-links,.text-link,.filter,.hero-stats span,.qa-hours span,.artwork-heading p,.class-art-gallery figcaption,.learn-loop li{
+ font-size:var(--fs-meta)}
+.project h3{font-size:1.0625rem}
+.example h4{font-weight:700;letter-spacing:.01em}
+/* Transcreation: the English original reads at body size; the Portuguese is the display line */
+.source-term,#transcreation .source-term{font-size:var(--fs-body);line-height:1.45;color:var(--muted)}
+.term-pair{gap:6px}
+.term-pair strong,.recent-examples .term-pair strong{font-size:clamp(1.375rem,1.1rem + .9vw,1.75rem);line-height:1.2}
+/* Game logos above each group of puns; ZEXAL shows its logo only */
+.game-puns{margin-top:30px}
+.game-puns+.game-puns{margin-top:40px}
+.game-logo{display:block;height:84px;width:auto;margin:0 0 8px}
+.zexal-art.zexal-logo{max-width:340px;align-self:center}
+.zexal-logo img{width:100%;height:auto}
+/* Unreal case: the number and a short line fill the left column */
+.case-stat{margin:22px 0 4px;display:flex;flex-direction:column;line-height:1.2}
+.case-stat strong{font-family:var(--display-font);font-weight:400;font-size:clamp(2rem,3vw,2.625rem);letter-spacing:-.03em;color:var(--accent)}
+.case-stat span{font-size:var(--fs-meta);color:var(--muted)}
+.case-stat-note{margin:0;font-size:var(--fs-meta);color:var(--muted);max-width:260px}
+@media(max-width:650px){
+ .game-logo{height:64px}
+ .zexal-art.zexal-logo{max-width:260px}
+ .case-stat{margin-top:14px}
+}
+/* Audiovisual: both column headings are display titles, items below are card titles */
+.av-work>h3{font-family:var(--display-font);font-size:var(--fs-display);font-weight:400;letter-spacing:-.035em;line-height:1.14;margin:0 0 13px}
+.experience dd b{font-size:inherit}
+.opening-text .primary-profile .hero-actions .opening-links{font-size:var(--fs-meta)}
