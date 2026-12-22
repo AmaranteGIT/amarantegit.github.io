@@ -561,3 +561,12 @@ body{font-size:var(--fs-body);overflow-x:clip}
 /* Yu-Gi-Oh! block: same break as between sections (spacing token + dark top rule), still inside Transcreation */
 #transcreation .zexal-intro{margin-top:var(--section-space);padding-top:28px;border-top:1px solid var(--ink)}
 @media(max-width:650px){#transcreation .zexal-intro{margin-top:var(--section-space);padding-top:22px}}
+/* More room between every dark section rule and its title, from one token */
+:root{--line-gap:30px}
+@media(max-width:650px){:root{--line-gap:22px}}
+#transcreation .zexal-intro{padding-top:var(--line-gap)}
+@media(max-width:650px){#transcreation .zexal-intro{padding-top:var(--line-gap)}}
+/* Contact: the right column starts on the heading's top line, with no second rule above it */
+.contact-layout{padding-top:var(--line-gap)}
+.contact-details div:first-child{border-top:0;padding-top:4px}
+.contact h2{margin-top:0}
