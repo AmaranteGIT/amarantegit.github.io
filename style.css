@@ -575,3 +575,6 @@ body{font-size:var(--fs-body);overflow-x:clip}
 #tabletop .tabletop-intro>div:first-child{grid-column:1/3;max-width:none}
 #tabletop .tabletop-links{grid-column:3;justify-self:start;align-items:flex-start;text-align:left}
 @media(max-width:850px){#tabletop .tabletop-intro{display:block}#tabletop .tabletop-intro>div:first-child{max-width:740px}}
+/* Live check fixes: space after the loop-back arrow; even lines in the short PokéRPG cards */
+.research-cols .learn-loop li.loop-back::before{content:"\21BA";margin-right:.4em}
+#tabletop .tabletop-grid p{text-wrap:balance}
