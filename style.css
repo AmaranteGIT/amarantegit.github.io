@@ -558,3 +558,6 @@ body{font-size:var(--fs-body);overflow-x:clip}
 @media(max-width:520px){.research-cols .learn-loop ol{column-gap:34px;row-gap:32px}.research-cols .learn-loop li:nth-child(1)::after{right:-24px}.research-cols .learn-loop li:nth-child(3)::after{left:-24px}}
 .research-cols .research-case{margin-top:0;max-width:none}
 @media(max-width:1000px){.research-cols{grid-template-columns:minmax(0,1fr);gap:28px}}
+/* Yu-Gi-Oh! block: same break as between sections (spacing token + dark top rule), still inside Transcreation */
+#transcreation .zexal-intro{margin-top:var(--section-space);padding-top:28px;border-top:1px solid var(--ink)}
+@media(max-width:650px){#transcreation .zexal-intro{margin-top:var(--section-space);padding-top:22px}}
