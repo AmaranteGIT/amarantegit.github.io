@@ -465,3 +465,6 @@ main>#transcreation,main>#tabletop,main>#about{padding-block:var(--section-space
  .rpg-emblem{width:36px;height:36px}
 }
 @media(max-width:380px){.hero-stats strong{font-size:1.5rem}.opening-title .hero-stats{gap:12px 14px}}
+/* Unreal case: an original game-engine sign (cube with move axes), same stroke as the section signs */
+.case-sign{display:inline-block;vertical-align:-4px;margin-right:12px;color:var(--accent)}
+@media(max-width:650px){.case-sign{width:28px;height:28px;margin-right:10px}}
