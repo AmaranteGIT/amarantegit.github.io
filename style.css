@@ -570,3 +570,8 @@ body{font-size:var(--fs-body);overflow-x:clip}
 .contact-layout{padding-top:var(--line-gap)}
 .contact-details div:first-child{border-top:0;padding-top:4px}
 .contact h2{margin-top:0}
+/* PokéRPG: links start on the same line as the third column below, left-aligned */
+#tabletop .tabletop-intro{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:27px;align-items:start}
+#tabletop .tabletop-intro>div:first-child{grid-column:1/3;max-width:none}
+#tabletop .tabletop-links{grid-column:3;justify-self:start;align-items:flex-start;text-align:left}
+@media(max-width:850px){#tabletop .tabletop-intro{display:block}#tabletop .tabletop-intro>div:first-child{max-width:740px}}
