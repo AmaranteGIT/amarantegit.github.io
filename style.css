@@ -368,3 +368,8 @@ main>#about{--muted:#3e302a;background:var(--about-stone);padding-block:var(--se
 
 /* Celular: cabeçalho mais baixo. A navegação fica numa linha só, com rolagem lateral, em vez de quebrar em várias linhas. */
 @media(max-width:650px){html{scroll-padding-top:92px}.top-inner{padding-block:8px}.home{margin-bottom:4px}.top-inner nav{flex-wrap:nowrap;white-space:nowrap;overflow-x:auto;gap:15px;padding-bottom:6px;scrollbar-width:none;-webkit-overflow-scrolling:touch}.top-inner nav::-webkit-scrollbar{display:none}.top-inner nav a{flex:none}}
+
+/* PokéRPG: livro de regras e Facebook empilhados no lugar do link único */
+.tabletop-links{display:flex;flex-direction:column;align-items:flex-start;gap:10px;flex:none}
+.tabletop-links .text-link{margin-top:0}
+@media(max-width:650px){.tabletop-links{flex-direction:row;flex-wrap:wrap;gap:10px 22px;margin-top:12px}}
