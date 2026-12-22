@@ -373,3 +373,14 @@ main>#about{--muted:#3e302a;background:var(--about-stone);padding-block:var(--se
 .tabletop-links{display:flex;flex-direction:column;align-items:flex-start;gap:10px;flex:none}
 .tabletop-links .text-link{margin-top:0}
 @media(max-width:650px){.tabletop-links{flex-direction:row;flex-wrap:wrap;gap:10px 22px;margin-top:12px}}
+/* R4: Mortuary case facts, recent wordplay, smaller ZEXAL art */
+.case-facts{list-style:none;margin:0 0 18px;padding:0;max-width:560px}
+.case-facts li{margin:0 0 8px;color:var(--muted);font-size:var(--body-size);line-height:1.55}
+.case-facts b{color:var(--ink)}
+.recent-intro{max-width:880px}
+.recent-intro h3{font-family:var(--display-font);font-size:var(--display-title);font-weight:400;letter-spacing:-.035em;line-height:1.14;margin:0 0 13px}
+.recent-intro p{margin:0}
+.recent-examples .term-pair strong{font-size:clamp(1.25rem,1.8vw,1.5rem)}
+#transcreation .zexal-intro{grid-template-columns:minmax(0,1.6fr) minmax(0,.7fr);margin-top:46px;padding-top:30px;border-top:1px solid var(--creative-rule)}
+.zexal-art{max-width:380px}
+@media(max-width:650px){#transcreation .zexal-intro{grid-template-columns:1fr;margin-top:32px}}
