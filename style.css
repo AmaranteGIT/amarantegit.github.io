@@ -468,3 +468,21 @@ main>#transcreation,main>#tabletop,main>#about{padding-block:var(--section-space
 /* Unreal case: an original game-engine sign (cube with move axes), same stroke as the section signs */
 .case-sign{display:inline-block;vertical-align:-4px;margin-right:12px;color:var(--accent)}
 @media(max-width:650px){.case-sign{width:28px;height:28px;margin-right:10px}}
+/* R6: hero numbers in two rows (three small on top, two big below) */
+.opening-title .hero-stats{grid-template-columns:repeat(6,minmax(0,1fr));gap:18px 18px}
+.hero-stats .stat-small{grid-column:span 2}
+.hero-stats .stat-big{grid-column:span 3}
+.hero-stats .stat-small strong{font-size:clamp(1.5rem,2vw,1.875rem)}
+.hero-stats .stat-big strong{font-size:clamp(2rem,3vw,2.625rem)}
+@media(max-width:650px){.opening-title .hero-stats{gap:14px 12px}.hero-stats .stat-small strong{font-size:1.5rem}.hero-stats .stat-big strong{font-size:1.875rem}}
+@media(max-width:380px){.hero-stats .stat-small strong{font-size:1.3rem}.hero-stats .stat-big strong{font-size:1.6rem}.hero-stats span{font-size:.8125rem}}
+/* R6: backgrounds alternate white and the one light tone, no dark band.
+   Games, Subtitling, PokéRPG and About carry the tone; the rest stay white. */
+main>#transcreation{--creative-paper:var(--ink);--creative-muted:var(--muted);--creative-rule:var(--rule);background:transparent;color:var(--ink)}
+#transcreation .section-line{border-color:var(--ink)}
+#transcreation .section-sign{color:var(--accent)}
+#games,#audiovisual{--rule:var(--band-rule);background:var(--band);box-shadow:0 0 0 100vmax var(--band);clip-path:inset(0 -100vmax)}
+main>#tabletop,main>#about{--rule:var(--band-rule)}
+#games,#audiovisual,#qa,#research{padding-block:var(--section-space)}
+main>#transcreation,main>#tabletop,main>#about{padding-block:var(--section-space)}
+#contact{padding-top:var(--section-space)}
