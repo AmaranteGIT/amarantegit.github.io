@@ -591,3 +591,4 @@ main>#games,main>#transcreation,main>#audiovisual,main>#qa,main>#tabletop,main>#
 .cv-button:hover{background:var(--accent);color:#fff;text-decoration:none}
 .hero-actions .opening-links{flex-basis:100%}
 .contact-details .cv-ats{display:block;width:max-content;margin-top:6px;font-size:var(--fs-meta);font-weight:400}
+.hero-actions .contact-button{margin-top:0}
