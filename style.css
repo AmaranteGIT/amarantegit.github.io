@@ -619,7 +619,6 @@ main>#games,main>#transcreation,main>#audiovisual,main>#qa,main>#tabletop,main>#
 .small-note,.research-policy,.artwork-heading p{text-wrap:balance}
 /* R10e: no rule under the last contact row (CV) */
 .contact-details div:last-child{border-bottom:0;padding-bottom:0}
-/* R10f: illustration credit sits under the gallery, like the other notes; sections a little closer together */
-#tabletop .art-note{margin:12px 0 0;text-align:right;color:var(--muted)}
-:root{--section-space:60px}
-@media(max-width:650px){:root{--section-space:40px}}
+/* R10g: sections closer together (72px before R10f, 60px in R10f) */
+:root{--section-space:50px}
+@media(max-width:650px){:root{--section-space:32px}}
