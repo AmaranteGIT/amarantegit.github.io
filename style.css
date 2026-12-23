@@ -472,10 +472,10 @@ main>#transcreation,main>#tabletop,main>#about{padding-block:var(--section-space
 .opening-title .hero-stats{grid-template-columns:repeat(6,minmax(0,1fr));gap:18px 18px}
 .hero-stats .stat-small{grid-column:span 2}
 .hero-stats .stat-big{grid-column:span 3}
-.hero-stats .stat-small strong{font-size:clamp(1.5rem,2vw,1.875rem)}
-.hero-stats .stat-big strong{font-size:clamp(2rem,3vw,2.625rem)}
-@media(max-width:650px){.opening-title .hero-stats{gap:14px 12px}.hero-stats .stat-small strong{font-size:1.5rem}.hero-stats .stat-big strong{font-size:1.875rem}}
-@media(max-width:380px){.hero-stats .stat-small strong{font-size:1.3rem}.hero-stats .stat-big strong{font-size:1.6rem}.hero-stats span{font-size:.8125rem}}
+/* R10: all five numbers share one size, so the top row weighs the same as the bottom */
+.hero-stats .stat-small strong,.hero-stats .stat-big strong{font-size:clamp(1.75rem,2.5vw,2.25rem)}
+@media(max-width:650px){.opening-title .hero-stats{gap:14px 12px}.hero-stats .stat-small strong,.hero-stats .stat-big strong{font-size:1.75rem}}
+@media(max-width:380px){.hero-stats .stat-small strong,.hero-stats .stat-big strong{font-size:1.45rem}.hero-stats span{font-size:.8125rem}}
 /* R6: backgrounds alternate white and the one light tone, no dark band.
    Games, Subtitling, PokéRPG and About carry the tone; the rest stay white. */
 main>#transcreation{--creative-paper:var(--ink);--creative-muted:var(--muted);--creative-rule:var(--rule);background:transparent;color:var(--ink)}
