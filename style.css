@@ -592,3 +592,8 @@ main>#games,main>#transcreation,main>#audiovisual,main>#qa,main>#tabletop,main>#
 .hero-actions .opening-links{flex-basis:100%}
 .contact-details .cv-ats{display:block;width:max-content;margin-top:6px;font-size:var(--fs-meta);font-weight:400}
 .hero-actions .contact-button{margin-top:0}
+/* R8: hero numbers line up with the block's edges: top row start / centre / end, bottom row start / end.
+   Right-hand labels wrap to the width of their number so the number sits flush right. */
+.opening-title .hero-stats li:nth-child(2){justify-self:center}
+.opening-title .hero-stats li:nth-child(3),.opening-title .hero-stats li:nth-child(5){justify-self:end}
+.opening-title .hero-stats li:nth-child(3) span,.opening-title .hero-stats li:nth-child(5) span{contain:inline-size}
