@@ -578,3 +578,7 @@ body{font-size:var(--fs-body);overflow-x:clip}
 /* Live check fixes: space after the loop-back arrow; even lines in the short PokéRPG cards */
 .research-cols .learn-loop li.loop-back::before{content:"\21BA";margin-right:.4em}
 #tabletop .tabletop-grid p{text-wrap:balance}
+/* R8: each section's colour runs from its own top rule to the next section's rule.
+   All vertical space now sits below the content, so the band edge meets the line. */
+main>#games,main>#transcreation,main>#audiovisual,main>#qa,main>#tabletop,main>#research,main>#about{padding-top:0;padding-bottom:calc(2*var(--section-space))}
+main>#contact{padding-top:0}
