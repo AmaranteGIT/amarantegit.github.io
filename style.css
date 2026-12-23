@@ -606,3 +606,12 @@ main>#games,main>#transcreation,main>#audiovisual,main>#qa,main>#tabletop,main>#
  .section-line p,.trans-section .section-line p{line-height:1.6;margin-top:calc(var(--fs-section)*(((1.17 - 1.117)/2) + .189) - .4305em)}
  #tabletop .section-line p{margin-top:calc(max(0px,(40px - 1.17*var(--fs-section))/2) + var(--fs-section)*(((1.17 - 1.117)/2) + .189) - .4305em)}
 }
+
+/* R10b: a game's name never breaks across lines */
+.game-name{white-space:nowrap}
+.project h3,.credit-list li{container-type:inline-size}
+.game-fit{font-size:min(1em,var(--fit))}
+/* R10b: the two case links under the hero buttons have no rule under them; hover keeps its underline */
+.hero-actions .opening-links a{border-bottom:0;padding-bottom:0}
+/* R10b: Transcreation notes sit on the right, with no rule above them */
+#transcreation .trans-inner>.small-note{border-top:0;padding-top:0;text-align:right}
