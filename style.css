@@ -597,3 +597,12 @@ main>#games,main>#transcreation,main>#audiovisual,main>#qa,main>#tabletop,main>#
 .opening-title .hero-stats li:nth-child(2){justify-self:center}
 .opening-title .hero-stats li:nth-child(3),.opening-title .hero-stats li:nth-child(5){justify-self:end}
 .opening-title .hero-stats li:nth-child(3) span,.opening-title .hero-stats li:nth-child(5) span{contain:inline-size}
+/* R8: "hours of game LQA" wrapped to three or four lines under ~900; give it two */
+.opening-title .hero-stats li:nth-child(3) span{contain:none;width:6.75em}
+/* R8: the small text on the right of each section title sits at the top,
+   its capital letters level with the title's (Arial: ascent .905, descent .212, caps .716) */
+@media(min-width:651px){
+ .section-line{align-items:flex-start}
+ .section-line p,.trans-section .section-line p{line-height:1.6;margin-top:calc(var(--fs-section)*(((1.17 - 1.117)/2) + .189) - .4305em)}
+ #tabletop .section-line p{margin-top:calc(max(0px,(40px - 1.17*var(--fs-section))/2) + var(--fs-section)*(((1.17 - 1.117)/2) + .189) - .4305em)}
+}
