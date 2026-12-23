@@ -582,3 +582,12 @@ body{font-size:var(--fs-body);overflow-x:clip}
    All vertical space now sits below the content, so the band edge meets the line. */
 main>#games,main>#transcreation,main>#audiovisual,main>#qa,main>#tabletop,main>#research,main>#about{padding-top:0;padding-bottom:calc(2*var(--section-space))}
 main>#contact{padding-top:0}
+/* R8: tighter gap between sections (was 2×72 px desktop, 2×48 px mobile) */
+:root{--section-gap:96px}
+@media(max-width:650px){:root{--section-gap:64px}}
+main>#games,main>#transcreation,main>#audiovisual,main>#qa,main>#tabletop,main>#research,main>#about{padding-bottom:var(--section-gap)}
+/* CV: an outline button beside "Email me", and a row in the contact list */
+.cv-button{display:inline-block;padding:11px 21px;border:1px solid var(--accent);color:var(--accent);font-weight:700;white-space:nowrap}
+.cv-button:hover{background:var(--accent);color:#fff;text-decoration:none}
+.hero-actions .opening-links{flex-basis:100%}
+.contact-details .cv-ats{display:block;width:max-content;margin-top:6px;font-size:var(--fs-meta);font-weight:400}
