@@ -615,3 +615,5 @@ main>#games,main>#transcreation,main>#audiovisual,main>#qa,main>#tabletop,main>#
 .hero-actions .opening-links a{border-bottom:0;padding-bottom:0}
 /* R10b: Transcreation notes sit on the right, with no rule above them */
 #transcreation .trans-inner>.small-note{border-top:0;padding-top:0;text-align:right}
+/* R10c: short notes break into lines of similar length, so no line is left with two or three words */
+.small-note,.research-policy,.artwork-heading p{text-wrap:balance}
