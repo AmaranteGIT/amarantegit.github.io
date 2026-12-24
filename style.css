@@ -622,3 +622,4 @@ main>#games,main>#transcreation,main>#audiovisual,main>#qa,main>#tabletop,main>#
 /* R10g: sections closer together (72px before R10f, 60px in R10f) */
 :root{--section-space:50px}
 @media(max-width:650px){:root{--section-space:32px}}
+.term-pairs{display:grid;grid-template-columns:repeat(2,minmax(104px,max-content));column-gap:10px;align-items:start}
